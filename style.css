@@ -1,0 +1,119 @@
+* {
+  font-family: "Caveat", cursive;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+.main{
+    background-color: black;
+}
+.notes-container{
+    padding: 20px;
+}
+.head img{
+    height: 35px;
+    display: inline-block;
+}
+.head h1{
+    display: inline; 
+}
+.head{
+    background-color: greenyellow;
+    height: 60px;
+    padding: 10px;
+    padding-bottom: 10px;
+    border-radius: 10px;
+    position: relative;
+    top: 0px;
+}
+.container-format{
+    width: 30%;
+    background-color: lightsalmon;
+    font-size: x-large;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-radius: 10px;
+    padding-bottom: 10px;
+    margin-left: 30px;
+    margin-top: 20px;
+    display: inline-block;
+}
+.container-format button{
+    padding-bottom: 10px;
+    padding-top: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    font-size: medium;
+    margin-left: 40%;
+    display: inline-block;
+}
+.add-button{
+    background-color: greenyellow;
+    color: black;
+    border-radius: 100%;
+    border: none;
+    padding-bottom: 5px;
+    padding-top: 5px;
+    padding-left: 15px;
+    padding-right: 15px;
+    font-size: xx-large;
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+}
+.popup-overlay{
+    background-color: black;
+    opacity: 0.8;
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 0%;
+    left: 0%;
+    z-index: 1;
+    display: none;
+}
+.popup-box{
+    background-color: lightsalmon;
+    width: 30%;
+    padding: 25px;
+    border-radius: 10px;
+    position: absolute;
+    top: 20%;
+    left: 32%;
+    z-index: 2;
+    display: none;
+}
+.popup-box input{
+    background: transparent;
+    border:none;
+    width: 100%;
+    margin: 5px;
+    padding: 5px;
+    border-bottom: solid black 1px;
+    font-size: 20px;
+}
+.popup-box textarea{
+    background: transparent;
+    border:none;
+    width: 100%;
+    margin: 5px;
+    padding: 5px;
+    border-bottom: solid black 1px;
+    font-size: 20px;
+}
+.popup-box ::placeholder{
+    color: black;
+}
+.popup-box button{
+    background-color: black;
+    color: lightsalmon;
+    border: none;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    font-size: large;
+}
+.popup-box :focus{
+    outline: none;
+}
